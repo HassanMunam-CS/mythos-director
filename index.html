@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mythos Director</title>
+    <link rel="stylesheet" href="style.css?v=2">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Mythos Director</h1>
+            <p>Multimodal Creative Storytelling</p>
+        </header>
+
+        <section class="input-section">
+            <div class="input-group">
+                <label for="prompt">Story Idea</label>
+                <textarea id="prompt" placeholder="A dragon protecting a mountain village..."></textarea>
+            </div>
+            <div class="row">
+                <div class="input-group">
+                    <label for="genre">Genre (Optional)</label>
+                    <input type="text" id="genre" placeholder="Fantasy, Sci-Fi...">
+                </div>
+                <div class="input-group">
+                    <label for="characters">Characters (Optional)</label>
+                    <input type="text" id="characters" placeholder="Eldor the Dragon...">
+                </div>
+            </div>
+            <button id="generateBtn" class="primary-btn">Generate Story</button>
+            <div id="loading" class="hidden loading-msg">Gathering creative energies...</div>
+            <div id="error" class="hidden error-msg"></div>
+        </section>
+
+        <section id="story-container" class="story-container hidden">
+            <!-- Scenes will be injected here -->
+        </section>
+    </div>
+
+    <script src="app.js?v=2"></script>
+</body>
+</html>
